@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+outputs/
+outputs_default/
+outputs_timed/
+*.npy
